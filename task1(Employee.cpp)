@@ -1,4 +1,3 @@
-
 #include "Employee.h"
 
 Employee::Employee() : WEEKLY_WORKING_HOURS(40)
